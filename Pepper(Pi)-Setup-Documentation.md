@@ -20,6 +20,7 @@ Some dependencies
 <br>`sudo apt-get install libdbus-glib-1-2`</br>
 <br>`sudo apt-get install libgtk2.0-0`</br>
 <br>`sudo apt-get install libasound2`</br>
+<br>`sudo apt-get install xauth`</br>
 
 Install [PyVirtualDisplay](https://pypi.org/project/PyVirtualDisplay/), a wrapper for Xvfb, making it easier to work with your virtual display in python.
 <br>`pip install pyvirtualdisplay`</br>
