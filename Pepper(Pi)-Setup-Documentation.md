@@ -18,9 +18,9 @@ If  were running an older [Debian](https://www.debian.org/) image, then you woul
 <br>`sudo apt-get install iceweasel`</br>
 
 Some dependencies 
-<br>`apt-get install libdbus-glib-1-2`</br>
-<br>`apt-get install libgtk2.0-0`</br>
-<br>`apt-get install libasound2`</br>
+<br>`sudo apt-get install libdbus-glib-1-2`</br>
+<br>`sudo apt-get install libgtk2.0-0`</br>
+<br>`sudo apt-get install libasound2`</br>
 
 Install [PyVirtualDisplay](https://pypi.org/project/PyVirtualDisplay/), a wrapper for Xvfb, making it easier to work with your virtual display in python.
 <br>`pip install pyvirtualdisplay`</br>
