@@ -24,7 +24,9 @@ Some dependencies
 
 Install [PyVirtualDisplay](https://pypi.org/project/PyVirtualDisplay/), a wrapper for Xvfb, making it easier to work with your virtual display in python.
 <br>`pip install pyvirtualdisplay`</br>
- 
+
+To leave the virtual environment you're working in: 
+<br>`deactivate.`</br>
 
 
 
