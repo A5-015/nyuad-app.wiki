@@ -3,7 +3,6 @@
 Download DietPi, [flash](https://www.balena.io/etcher/) onto microSD, and configure files as needed. Setup the pi (password, host-name, pip,needed software, performance options, timezone, etc.)
 
 Get [virtual environments](https://www.davidfischer.name/2010/04/why-you-should-be-using-pip-and-virtualenv/). Here's how to install it with pip:
-
 <br>`pip install virtualenv`</br>
 
 Setup a new virtual environment and download necessary dependencies or software.
