@@ -1,6 +1,6 @@
 *This document assumes you are comfortable with RasPis, terminal commands, and will be using [DietPi](https://dietpi.com/) as the operating software for the RasPi.*
 
-Download DietPi, [flash](https://www.balena.io/etcher/) onto microSD, and configure files as needed. Setup the pi (password, host-name, python and pip ,needed software, performance options, timezone, etc.)
+Download DietPi, [flash](https://www.balena.io/etcher/) onto microSD, and configure files as needed. Setup the pi (password, host-name, python and pip, needed software, performance options, timezone, etc.)
 
 Get [virtual environments](https://www.davidfischer.name/2010/04/why-you-should-be-using-pip-and-virtualenv/). Here's how to install it with pip:
 <br>`pip install virtualenv`</br>
