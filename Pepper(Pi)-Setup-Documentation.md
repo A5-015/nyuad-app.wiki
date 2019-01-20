@@ -26,7 +26,7 @@ Install [PyVirtualDisplay](https://pypi.org/project/PyVirtualDisplay/), a wrappe
 <br>`pip install pyvirtualdisplay`</br>
 
 To leave the virtual environment you're working in: 
-<br>`deactivate.`</br>
+<br>`deactivate`</br>
 
 
 
