@@ -9,7 +9,6 @@ This document assumes you are comfortable with RasPis, terminal commands, and wi
 
 3. Part of running a scraper (assuming you require Selenium to interact with Java elements on dynamic websites) headless on a Raspberry Pi requires one to have some sort of screen simulator and an efficient webdriver (eg. Firefox). It is possible to simulate the screen with [Xvfb](https://en.wikipedia.org/wiki/Xvfb)
 <br>`sudo apt-get install xvfb`</br>
-
 If  were running an older [Debian](https://www.debian.org/) image, then you would have had access to Iceweasel, which was the Linux equivalent of Firefox. However, that's not something to worry about anymore. Running the install for iceweasel simply installs [Firefox ESR](https://www.mozilla.org/en-US/firefox/organizations/)
 
 <br>`sudo apt-get install iceweasel`</br>
