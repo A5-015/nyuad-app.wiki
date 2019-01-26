@@ -1,8 +1,16 @@
 *This document assumes you are comfortable with RasPis, terminal commands, and will be using [DietPi](https://dietpi.com/) as the operating software for the RasPi.*
 
+**Pre-Setup**
+
 Download DietPi, [flash](https://www.balena.io/etcher/) onto microSD, and configure files as needed. Setup the pi (password, host-name, python 3 (python 2 dies on Jan 1st 2020) and pip, needed software, performance options, timezone, etc.). 
 
+If for some reason you have both Python2 and Python3 installed, determine the version of 2 you have (eg. 2.7) and run the following commands: 
+<br>`sudo apt-get remove python2.7`</br>
+<br>`sudo apt-get autoremovep`</br>
+
 Quick Tip: get openSSH instead of the pre-installed DropBear, as the latter doesn't do so well with SSH File Transfer Protocol (SFTP) which we will use to communicate between your personal computer and Pepper(Pi).
+
+**Setup**
 
 Get [virtual environments](https://www.davidfischer.name/2010/04/why-you-should-be-using-pip-and-virtualenv/). Here's how to install it with pip:
 <br>`pip install virtualenv`</br>
