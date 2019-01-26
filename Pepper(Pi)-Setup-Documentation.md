@@ -6,7 +6,7 @@ Download DietPi, [flash](https://www.balena.io/etcher/) onto microSD, and config
 
 If for some reason you have both Python2 and Python3 installed, determine the version of 2 you have (eg. 2.7) and run the following commands: 
 <br>`sudo apt-get remove python2.7`</br>
-<br>`sudo apt-get autoremovep`</br>
+<br>`sudo apt-get autoremove`</br>
 
 Quick Tip: get openSSH instead of the pre-installed DropBear, as the latter doesn't do so well with SSH File Transfer Protocol (SFTP) which we will use to communicate between your personal computer and Pepper(Pi).
 
