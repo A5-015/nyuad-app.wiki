@@ -26,7 +26,7 @@ Part of running a scraper (assuming you require Selenium to interact with Java e
 <br>`pip3 install xvfbwrapper`</br>
 
 If you were running an older [Debian](https://www.debian.org/) image, then you would have had access to Iceweasel, which was the Linux equivalent of Firefox. However, that's not something to worry about anymore. Running the install for iceweasel simply installs [Firefox ESR](https://www.mozilla.org/en-US/firefox/organizations/), a stable Firefox release used for mass deployment. And, yep, [selenium supports Firefox ESR](https://www.seleniumhq.org/about/platforms.jsp)
-<br>`pip3 install iceweasel`</br>
+<br>`sudo apt-get install iceweasel`</br>
 
 Some dependencies 
 <br>`pip3 install libdbus-glib-1-2`</br>
