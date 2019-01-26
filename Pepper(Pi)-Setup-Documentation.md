@@ -1,11 +1,13 @@
 *This document assumes you are comfortable with RasPis, terminal commands, and will be using [DietPi](https://dietpi.com/) as the operating software for the RasPi.*
 
-Download DietPi, [flash](https://www.balena.io/etcher/) onto microSD, and configure files as needed. Setup the pi (password, host-name, python and pip, needed software, performance options, timezone, etc.)
+Download DietPi, [flash](https://www.balena.io/etcher/) onto microSD, and configure files as needed. Setup the pi (password, host-name, python 3 (python 2 dies on Jan 1st 2020) and pip, needed software, performance options, timezone, etc.). 
+
+Quick Tip: get openSSH instead of the pre-installed DropBear, as the latter doesn't do so well with SSH File Transfer Protocol (SFTP) which we will use to communicate between your personal computer and Pepper(Pi).
 
 Get [virtual environments](https://www.davidfischer.name/2010/04/why-you-should-be-using-pip-and-virtualenv/). Here's how to install it with pip:
 <br>`pip install virtualenv`</br>
 
-Setup a new virtual environment:
+Setup a new virtual environment (on both your RasPi and :
 <br>`virtualenv bs4env`</br>
 <br>`source bs4env/bin/activate`</br>
 <br>`pip install --upgrade pip`</br>
@@ -27,6 +29,14 @@ Install [PyVirtualDisplay](https://pypi.org/project/PyVirtualDisplay/), a wrappe
 
 To leave the virtual environment you're working in: 
 <br>`deactivate`</br>
+
+On your personal computer, install FileZilla, a tool used to transfer files between two devices using SSH (make sure your RasPi has DropBear).
+
+Intermission: Code (or find the code on the repository for) the scraper with BeautifulSoup and Selenium (install on both your computer and RasPi when you have bs4env activated) 
+<br>`pip install beautifulsoup4`</br>
+<br>`pip install selenium`</br>
+
+
 
 
 
