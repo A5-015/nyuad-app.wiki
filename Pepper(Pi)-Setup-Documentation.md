@@ -2,7 +2,7 @@
 
 **Pre-Setup**
 
-Download DietPi, [flash](https://www.balena.io/etcher/) onto microSD, and configure files as needed. Setup the pi (password, host-name, python 3 (python 2 dies on Jan 1st 2020), needed software, performance options, timezone, etc.). 
+Download DietPi, [flash](https://www.balena.io/etcher/) onto microSD, and configure files as needed. Setup the pi (password, host-name, python 3 (python 2 deprecates on Jan 1st 2020), needed software, performance options, timezone, etc.). 
 <br>`sudo apt-get install python3-pip`</br>
 
 If for some reason you have both Python2 and Python3 installed, determine the version of 2 you have (eg. 2.7) and run the following commands: 
