@@ -15,7 +15,7 @@ Quick Tip: get openSSH instead of the pre-installed DropBear, as the latter does
 Get [virtual environments](https://www.davidfischer.name/2010/04/why-you-should-be-using-pip-and-virtualenv/). Here's how to install it with pip:
 <br>`pip install virtualenv`</br>
 
-Setup a new virtual environment (on both your RasPi and :
+Setup a new virtual environment (on both your RasPi and personal computer) :
 <br>`virtualenv bs4env`</br>
 <br>`source bs4env/bin/activate`</br>
 <br>`pip install --upgrade pip`</br>
