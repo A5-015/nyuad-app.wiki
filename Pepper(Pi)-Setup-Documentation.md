@@ -17,9 +17,10 @@ Get [virtual environments](https://www.davidfischer.name/2010/04/why-you-should-
 <br>`pip install virtualenv`</br>
 
 Setup a new virtual environment (on both your RasPi and personal computer) :
+<br>`pip install --upgrade pip`</br>
 <br>`virtualenv bs4env`</br>
 <br>`source bs4env/bin/activate`</br>
-<br>`pip install --upgrade pip`</br>
+
 
 Part of running a scraper (assuming you require Selenium to interact with Java elements on dynamic websites) headless on a Raspberry Pi requires one to have some sort of screen simulator and an efficient webdriver (eg. Firefox). It is possible to simulate the screen with [Xvfb](https://en.wikipedia.org/wiki/Xvfb):
 <br>`sudo apt-get install xvfb`</br>
