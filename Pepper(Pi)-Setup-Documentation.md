@@ -3,6 +3,7 @@
 **Pre-Setup**
 
 Download DietPi, [flash](https://www.balena.io/etcher/) onto microSD, and configure files as needed. Setup the pi (password, host-name, python 3 (python 2 dies on Jan 1st 2020), needed software, performance options, timezone, etc.). 
+<br>`sudo apt-get install python3-pip`</br>
 
 If for some reason you have both Python2 and Python3 installed, determine the version of 2 you have (eg. 2.7) and run the following commands: 
 <br>`sudo apt-get remove python2.7`</br>
@@ -18,7 +19,6 @@ Get [virtual environments](https://www.davidfischer.name/2010/04/why-you-should-
 Setup a new virtual environment (on both your RasPi and personal computer) :
 <br>`virtualenv bs4env`</br>
 <br>`source bs4env/bin/activate`</br>
-<br>`sudo apt-get install python3-pip`</br>
 <br>`pip install --upgrade pip`</br>
 
 Part of running a scraper (assuming you require Selenium to interact with Java elements on dynamic websites) headless on a Raspberry Pi requires one to have some sort of screen simulator and an efficient webdriver (eg. Firefox). It is possible to simulate the screen with [Xvfb](https://en.wikipedia.org/wiki/Xvfb):
