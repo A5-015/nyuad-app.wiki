@@ -29,13 +29,14 @@ If you were running an older [Debian](https://www.debian.org/) image, then you w
 <br>`sudo apt-get install iceweasel`</br>
 
 Some dependencies 
-<br>`pip3 install libdbus-glib-1-2`</br>
-<br>`pip3 install libgtk2.0-0`</br>
-<br>`pip3 install libasound2`</br>
-<br>`pip3 install xauth`</br>
+<br>`sudo apt-get install libdbus-glib-1-2`</br>
+<br>`sudo apt-get install libgtk2.0-0`</br>
+<br>`sudo apt-get install libasound2`</br>
+<br>`sudo apt-get install xauth`</br>
 
 Install [PyVirtualDisplay](https://pypi.org/project/PyVirtualDisplay/), a wrapper for Xvfb, making it easier to work with your virtual display in python.
-<br>`pip install pyvirtualdisplay`</br>
+<br>`pip3 install pyvirtualdisplay`</br>
+<br>`pip3 install pytest`</br>
 
 To leave the virtual environment you're working in: 
 <br>`deactivate`</br>
