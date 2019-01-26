@@ -38,7 +38,7 @@ Install [PyVirtualDisplay](https://pypi.org/project/PyVirtualDisplay/), a wrappe
 <br>`pip3 install pyvirtualdisplay`</br>
 <br>`pip3 install pytest`</br>
 
-To run selenium with the latest Firefox, you require: 
+To run selenium with the latest Firefox, you require the geckodriver: 
 <br>`wget https://github.com/mozilla/geckodriver/releases/download/v0.19.1/geckodriver-v0.19.1-arm7hf.tar.gz`</br>
 <br>`tar -xf geckodriver-v0.19.1-arm7hf.tar.gz`</br>
 <br>`rm geckodriver-v0.19.1-arm7hf.tar.gz`</br>
