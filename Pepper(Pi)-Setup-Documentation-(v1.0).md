@@ -1,5 +1,8 @@
 *This document assumes you are comfortable with RasPis, terminal commands, and will be using [DietPi](https://dietpi.com/) as the operating software for the RasPi.*
 
+*These instructions set you up to use Selenium 2.53.6, the last Selenium 2.0 version. Selenium is now up to 3.14.x; thus this page may need to be future-proofed.*
+
+
 **Pre-Setup**
 
 Download DietPi, [flash](https://www.balena.io/etcher/) onto microSD, and configure files as needed. Setup the pi (password, host-name, python 3 (python 2 deprecates on Jan 1st 2020), needed software, performance options, timezone, etc.). 
