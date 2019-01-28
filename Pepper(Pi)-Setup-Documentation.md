@@ -14,10 +14,10 @@ Quick Tip: get openSSH instead of the pre-installed DropBear, as the latter does
 **Setup**
 
 Get [virtual environments](https://www.davidfischer.name/2010/04/why-you-should-be-using-pip-and-virtualenv/). Here's how to install it with pip:
-<br>`pip3 install --upgrade pip`</br>
 <br>`pip3 install virtualenv`</br>
 
 Setup a new virtual environment (on both your RasPi and personal computer) :
+<br>`pip3 install --upgrade pip`</br>
 <br>`virtualenv bs4env`</br>
 <br>`source bs4env/bin/activate`</br>
 
@@ -36,9 +36,8 @@ Some dependencies (you may or may not have)
 
 Install [PyVirtualDisplay](https://pypi.org/project/PyVirtualDisplay/), a wrapper for Xvfb, making it easier to work with your virtual display in python.
 <br>`pip3 install pyvirtualdisplay`</br>
-<br>`sudo apt-get install xauth`</br>
 <br>`pip3 install pytest`</br>
-
+<br>`pip3 install requests`</br>
 To run selenium with the latest Firefox, you require the geckodriver: 
 <br>`wget https://github.com/mozilla/geckodriver/releases/download/v0.19.1/geckodriver-v0.19.1-arm7hf.tar.gz`</br>
 <br>`tar -xf geckodriver-v0.19.1-arm7hf.tar.gz`</br>
