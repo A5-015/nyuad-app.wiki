@@ -36,6 +36,7 @@ Some dependencies (you may or may not have)
 
 Install [PyVirtualDisplay](https://pypi.org/project/PyVirtualDisplay/), a wrapper for Xvfb, making it easier to work with your virtual display in python.
 <br>`pip3 install pyvirtualdisplay`</br>
+<br>`sudo apt-get install xauth`</br>
 <br>`pip3 install pytest`</br>
 
 To run selenium with the latest Firefox, you require the geckodriver: 
